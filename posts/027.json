@@ -1,0 +1,17 @@
+{
+ "type": "hadis",
+ "palette": "zumrut",
+ "ambient_file": "audio/jamendo/2185505.mp3",
+ "ambient_start": 3,
+ "ambient_credit": "Müzik: “A New World”, zero-project / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: مَنْ أَحَبَّ أَنْ يَكُونَ أَقْوَى النَّاسِ فَلْيَتَوَكَّلْ عَلَى اللهِ.",
+ "turkish": "Resûlullah Efendimiz sallallâhü aleyhi ve sellem buyurdular: “**İnsanların en kuvvetlisi olmayı arzu eden, Allâhü Teâlâ’ya tevekkül etsin.**”",
+ "source": "Hâkim, el-Müstedrek",
+ "date": "29 Kasım 2026\n20 Cemâziyelâhir 1448",
+ "ar_size": 54,
+ "tr_size": 42,
+ "slides": [
+  {"kind": "photo", "photo": "photos/027-firtinada-agac.jpg", "title": "En kuvvetli insan", "subtitle": "Allah’a tevekkül edendir", "credit": "Fotoğraf: Andras Kovacs / Unsplash", "focus": "center 60%", "swipe": "Hadis-i şerifi okumak için kaydır  →"},
+  {"kind": "text"}
+ ]
+}
