@@ -29,6 +29,7 @@ Kullanıcı genellikle bir hadis-i şerifin Arapça metnini, Türkçe mealini ve
 
 - Her reelde **farklı bir ses**. Ses kaynağı **Jamendo**: Openverse API ile ara (`https://api.openverse.org/v1/audio/?q=...&source=jamendo&license=by,cc0`), dosyayı `https://prod-1.storage.jamendo.com/?trackid=<id>&format=mp32` adresinden indir, `audio/jamendo/<id>.mp3` olarak kaydet.
 - Yalnızca **CC BY veya CC0** lisanslı parçalar. **ND (türetilemez) lisanslıları kullanma** (videoya eklemek türetme sayılır). NC ve SA'dan da kaçın.
+- **Tarz: tasavvufi / makamsal.** Hesap sahibi tasavvufi havada müzik istiyor: ney, ud, kanun, tanbur, kemençe, rebab, duduk, santur gibi sazlarla çalınan, makamsal, Doğu/Orta Doğu esintili, tefekkür havasında parçalar. Aramada `sufi, ney, oud, kanun, duduk, santur, oriental, arabic, turkish, persian, middle eastern, meditation` gibi kelimeler kullan. Böyle bir parça bulunamazsa en yakın sakin, akustik (ör. arp, flüt, yaylı) parçayı seç ve kullanıcıya söyle. Kilise/ilahî (gospel, choir, christmas, chant) ya da başka dinlere ait ayin müziklerini kullanma.
 - Sözsüz (vocal etiketi olmayan), sakin, ağır tempolu parçalar. İndirdikten sonra ses seviyesine ve dalga biçimine bak: uzun sessizlikli, seyrek parçaları ele.
 - Gönderi dosyasında: `"ambient_file"`, gerekirse baştaki sessizliği atlamak için `"ambient_start"` (saniye), künye için `"ambient_credit"`.
 - Freesound bu bulut ortamından erişilemiyor (403); deneme. `audio/ambient.py` sentez sesleri yalnızca kullanıcı isterse kullanılır.
