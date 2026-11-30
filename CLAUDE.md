@@ -49,6 +49,7 @@ Kullanıcı genellikle bir hadis-i şerifin Arapça metnini, Türkçe mealini ve
   7. `📷 Fotoğraf: <Ad> / Unsplash` ve `🎵 Müzik: "<Parça>" – <Sanatçı> / Jamendo (CC BY 3.0)`
   8. Türkçe etiketler: `#hadis #hadisişerif #hadisler` + konuya özel 3–4 etiket + `#peygamberimiz #sünnet #hikmetnotlari`. `#reels` kullanma.
   9. İngilizce etiketler (Türkçelerin hemen ardından, aynı satırda): `#hadith #hadiths #prophetmuhammad #sunnah #islam #islamicreminders` + konuya özel 2–3 İngilizce etiket. Toplam etiket sayısı 30'u geçmesin (Instagram sınırı).
+- Paylaşmadan önce açıklamadaki Arapça metni ve meali gönderi dosyasındakiyle **karakter karakter karşılaştır** (meal için `**` işaretleri hariç birebir aynı olmalı). Açıklamayı elle yeniden yazma; metni dosyadan kopyala. Instagram'da paylaşılmış açıklama bu araçla düzeltilemiyor.
 - Açıklama 2200 karakteri geçmemeli (Instagram sınırı); uzun hadislerde öğüt cümlesini kısalt.
 - Açıklamada **yorum isteyen soru cümlesi kullanma** ("… nedir? Yorumlarda paylaşın.", "Siz ne düşünüyorsunuz?", "Dostunu etiketle" gibi). Hesap sahibi bunu istemiyor.
 
