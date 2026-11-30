@@ -1,0 +1,17 @@
+{
+ "type": "hadis",
+ "palette": "gul",
+ "ambient_file": "audio/jamendo/1000097.mp3",
+ "ambient_start": 5,
+ "ambient_credit": "Müzik: “The Gloaming (Instrumental)”, Josh Woodward / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: اِنَّ لُقْمَانَ قَالَ لِابْنِهِ: يَا بُنَيَّ عَلَيْكَ بِمُجَالَسَةِ الْعُلَمَاءِ وَاسْمَعْ كَلَامَ الْحُكَمَاءِ فَاِنَّ اللهَ يُحْيِي الْقَلْبَ الْمَيِّتَ بِنُورِ الْحِكْمَةِ كَمَا يُحْيِي الْاَرْضَ الْمَيْتَةَ بِوَابِلِ الْمَطَرِ.",
+ "turkish": "Resûlullah Efendimiz (s.a.v.) buyurdular: Lokman (a.s.), oğluna şöyle dedi: “**Ey yavrucuğum! (Hakîkî) âlimlerin meclislerine devam et. Hikmet sahibi zâtların sözlerini dinle. Zira Allâhü Teâlâ, sağanak yağmur ile ölü toprağı dirilttiği gibi, hikmet nûruyla da ölü kalbi diriltir.**”",
+ "source": "Heysemî, Mecmau’z-Zevâid",
+ "date": "30 Kasım 2026\n21 Cemâziyelâhir 1448",
+ "ar_size": 46,
+ "tr_size": 34,
+ "slides": [
+  {"kind": "photo", "photo": "photos/028-yagmurda-filiz.jpg", "title": "Kalplerin yağmuru", "subtitle": "Hikmet nûru ölü kalbi diriltir", "credit": "Fotoğraf: Ksenia Pixelesse / Unsplash", "focus": "center 60%", "swipe": "Hadis-i şerifi okumak için kaydır  →"},
+  {"kind": "text"}
+ ]
+}
