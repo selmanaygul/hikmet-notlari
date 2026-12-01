@@ -48,6 +48,7 @@ Her gönderi `posts/<id>.json` içinde `"palette"` ile kendi rengini seçer. Koy
 | 026 | Bilmemenin edebi | foto: açık zeminde eski kitap yığını (Unsplash) | nane | "Meditation at the Full Moon" (Jamendo, CC BY) |
 | 027 | En kuvvetli insan: tevekkül | foto: fırtına bulutları altında dimdik ağaç (Unsplash) | zumrut | "A New World" piyano (Jamendo, CC BY) |
 | 028 | Kalplerin yağmuru: hikmet | foto: yağmur damlalı toprakta filiz (Unsplash) | gul | "The Gloaming" akustik gitar (Jamendo, CC BY) |
+| 029 | O’nun izinden: sünnete tâbi olmak | foto: beyaz kumda ufka uzanan ayak izleri (Unsplash) | gokyuzu | "Duduk Improvisation 2" duduk (Jamendo, CC BY) |
 
 ## Fotoğraflı kapak (Unsplash)
 Kapak slaytında `"kind": "photo"` kullanılır: `photo` (photos/ altındaki dosya), `title`, `subtitle`, `credit` ("Fotoğraf: Ad Soyad / Unsplash"), isteğe bağlı `focus` (ör. "center 30%"). Fotoğraflar `images.unsplash.com`'dan indirilir; bu adres `hikmet-notlari` bulut ortamında izinlidir.

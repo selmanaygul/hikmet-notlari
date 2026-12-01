@@ -1,0 +1,17 @@
+{
+ "type": "hadis",
+ "palette": "gokyuzu",
+ "ambient_file": "audio/jamendo/548816.mp3",
+ "ambient_start": 0,
+ "ambient_credit": "Müzik: “Duduk Improvisation 2”, Sergo Wind / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَبَعًا لِمَا جِئْتُ بِهِ.",
+ "turkish": "Resûlullah Efendimiz sallallâhü aleyhi ve sellem buyurdular: “**Sizden hiçbiriniz, hevâsı (nefsinin arzu ve istekleri), benim, (Cenâb-ı Hak tarafından) getirip tebliğ buyurduklarıma (ve sünnetime) tâbi olmadıkça (kâmil) mümin olamaz.**”",
+ "source": "Mişkâtü’l-Mesâbîh",
+ "date": "01 Aralık 2026\n22 Cemâziyelâhir 1448",
+ "ar_size": 54,
+ "tr_size": 38,
+ "slides": [
+  {"kind": "photo", "photo": "photos/029-kumda-izler.jpg", "title": "O’nun izinden", "subtitle": "Nefsin arzuları sünnete tâbi olmalı", "credit": "Fotoğraf: Caleb Jack / Unsplash", "focus": "center 60%", "swipe": "Hadis-i şerifi okumak için kaydır  →"},
+  {"kind": "text"}
+ ]
+}
