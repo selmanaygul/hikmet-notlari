@@ -1,0 +1,17 @@
+{
+ "type": "hadis",
+ "palette": "lavanta",
+ "ambient_file": "audio/jamendo/1000271.mp3",
+ "ambient_start": 0,
+ "ambient_credit": "Müzik: “Petit Ney”, Patrick Sainton / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: اِتَّبِعُوا الْعُلَمَاءَ فَاِنَّهُمْ سُرُجُ الدُّنْيَا وَمَصَابِيحُ الْآخِرَةِ.",
+ "turkish": "Resûlullah Efendimiz sallallâhü aleyhi ve sellem buyurdular: “**(İlmiyle amel eden) âlimlere tâbi olunuz. Zira onlar, dünyanın (doğru yolu gösteren) ışıkları ve âhiretin kandilleridir.**”",
+ "source": "Süyûtî, el-Câmiu’s-Sağîr",
+ "date": "02 Aralık 2026\n23 Cemâziyelâhir 1448",
+ "ar_size": 54,
+ "tr_size": 40,
+ "slides": [
+  {"kind": "photo", "photo": "photos/030-fener.jpg", "title": "Yolu aydınlatanlar", "subtitle": "Âlimler, dünyanın ışıkları ve âhiretin kandilleridir", "credit": "Fotoğraf: rehan shaik / Unsplash", "focus": "60% 60%", "swipe": "Hadis-i şerifi okumak için kaydır  →"},
+  {"kind": "text"}
+ ]
+}
