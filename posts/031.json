@@ -1,9 +1,9 @@
 {
  "type": "hadis",
  "palette": "seher",
- "ambient_file": "audio/jamendo/810929.mp3",
- "ambient_start": 1,
- "ambient_credit": "Müzik: “Oud Topoud”, Patrick Sainton / Jamendo (CC BY 3.0)",
+ "ambient_file": "audio/jamendo/1549263.mp3",
+ "ambient_start": 5,
+ "ambient_credit": "Müzik: “Pan Flute Solo 11”, Carlos Carty / Jamendo (CC BY 3.0)",
  "arabic": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: اَلصَّوْمُ فِي الشِّتَاءِ اَلْغَنِيمَةُ الْبَارِدَةُ.",
  "turkish": "Resûlullah Efendimiz sallallâhü aleyhi ve sellem buyurdular: “**Kış günleri oruç tutmak, rahatça (meşakkatsiz) elde edilen bir ganimettir.**”",
  "source": "Müsned-i Ahmed bin Hanbel",
