@@ -1,0 +1,27 @@
+{
+ "type": "hadis",
+ "palette": "seher",
+ "ambient_file": "audio/jamendo/810929.mp3",
+ "ambient_start": 1,
+ "ambient_credit": "Müzik: “Oud Topoud”, Patrick Sainton / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: اَلصَّوْمُ فِي الشِّتَاءِ اَلْغَنِيمَةُ الْبَارِدَةُ.",
+ "turkish": "Resûlullah Efendimiz sallallâhü aleyhi ve sellem buyurdular: “**Kış günleri oruç tutmak, rahatça (meşakkatsiz) elde edilen bir ganimettir.**”",
+ "source": "Müsned-i Ahmed bin Hanbel",
+ "date": "03 Aralık 2026\n24 Cemâziyelâhir 1448",
+ "ar_size": 58,
+ "tr_size": 42,
+ "slides": [
+  {
+   "kind": "photo",
+   "photo": "photos/031-kis-seheri.jpg",
+   "title": "Kışın ganimeti",
+   "subtitle": "Kış orucu, zahmetsiz bir kazançtır",
+   "credit": "Fotoğraf: Ivan Stepanov / Unsplash",
+   "focus": "60% 50%",
+   "swipe": "Hadis-i şerifi okumak için kaydır  →"
+  },
+  {
+   "kind": "text"
+  }
+ ]
+}
