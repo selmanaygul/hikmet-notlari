@@ -1,0 +1,18 @@
+{
+ "type": "hadis",
+ "palette": "fildisi",
+ "label": "ÂYET-İ KERÎME",
+ "ambient_file": "audio/jamendo/1549242.mp3",
+ "ambient_start": 17,
+ "ambient_credit": "Müzik: “Pan Flute Solo 5”, Carlos Carty / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ اللهُ تَعَالَى: تَتَجَافَى جُنُوبُهُمْ عَنِ الْمَضَاجِعِ يَدْعُونَ رَبَّهُمْ خَوْفًا وَطَمَعًا وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ.",
+ "turkish": "Allâhü Teâlâ şöyle buyurdu -meâlen-: “**(O müminler), yanları yataklarından uzaklaşır (gece kalkar ve ibadet ederler), korku ve ümit içinde Rablerine dua ederler ve (onlar), kendilerine verdiğimiz rızıklardan hayra harcarlar.**”",
+ "source": "Secde Sûresi, âyet 16",
+ "date": "04 Aralık 2026\n25 Cemâziyelâhir 1448",
+ "ar_size": 52,
+ "tr_size": 40,
+ "slides": [
+  {"kind": "photo", "photo": "photos/032-dua.jpg", "title": "Gece kalkanlar", "subtitle": "Korku ve ümit içinde Rablerine dua ederler", "credit": "Fotoğraf: Haci / Unsplash", "focus": "60% 50%", "swipe": "Âyet-i kerîmeyi okumak için kaydır  →"},
+  {"kind": "text"}
+ ]
+}

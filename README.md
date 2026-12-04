@@ -51,6 +51,7 @@ Her gönderi `posts/<id>.json` içinde `"palette"` ile kendi rengini seçer. Koy
 | 029 | O’nun izinden: sünnete tâbi olmak | foto: beyaz kumda ufka uzanan ayak izleri (Unsplash) | gokyuzu | "Duduk Improvisation 2" duduk (Jamendo, CC BY) |
 | 030 | Yolu aydınlatanlar: âlimler | foto: alacakaranlıkta çayırda yanan fener (Unsplash) | lavanta | "Petit Ney" ney (Jamendo, CC BY) |
 | 031 | Kışın ganimeti: kış orucu | foto: seher vakti karlı orman ve ufuk (Unsplash) | seher | "Pan Flute Solo 11" kamış flüt (Jamendo, CC BY); ilk paylaşımdaki ud parçasında alkış vardı, silinip yeniden paylaşıldı |
+| 032 | Gece kalkanlar (Secde 16, âyet-i kerîme) | foto: camide elleri açık dua eden kişi, arkadan (Unsplash) | fildisi | "Pan Flute Solo 5" kamış flüt (Jamendo, CC BY) |
 
 ## Fotoğraflı kapak (Unsplash)
 Kapak slaytında `"kind": "photo"` kullanılır: `photo` (photos/ altındaki dosya), `title`, `subtitle`, `credit` ("Fotoğraf: Ad Soyad / Unsplash"), isteğe bağlı `focus` (ör. "center 30%"). Fotoğraflar `images.unsplash.com`'dan indirilir; bu adres `hikmet-notlari` bulut ortamında izinlidir.
