@@ -1,0 +1,18 @@
+{
+ "type": "hadis",
+ "palette": "kum",
+ "label": "ÂYET-İ KERÎME",
+ "ambient_file": "audio/jamendo/1549261.mp3",
+ "ambient_start": 1,
+ "ambient_credit": "Müzik: “Pan Flute Solo 9”, Carlos Carty / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ اللّٰهُ تَعَالَى: وَاِنَّ عَلَيْكُمْ لَحَافِظِينَ، كِرَامًا كَاتِبِينَ، يَعْلَمُونَ مَا تَفْعَلُونَ.",
+ "turkish": "Allâhü Teâlâ buyurdu -meâlen-: “**Ve şüphe yok ki sizin üzerinizde muhakkak (her yaptığınızı görüp kaydeden) hafaza melekleri vardır. Kirâmen Kâtibîn vardır ki onlar, siz ne yapıyorsanız bilirler.**”",
+ "source": "İnfitâr Sûresi, âyet 10-12",
+ "date": "05 Aralık 2026\n26 Cemâziyelâhir 1448",
+ "ar_size": 54,
+ "tr_size": 38,
+ "slides": [
+  {"kind": "photo", "photo": "photos/033-kalem.jpg", "title": "Kirâmen Kâtibîn", "subtitle": "Her yaptığımız yazılıyor", "credit": "Fotoğraf: Tony Chen / Unsplash", "focus": "40% 50%", "swipe": "Âyet-i kerîmeyi okumak için kaydır  →"},
+  {"kind": "text"}
+ ]
+}
