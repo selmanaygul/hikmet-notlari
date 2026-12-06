@@ -53,7 +53,7 @@ Her gönderi `posts/<id>.json` içinde `"palette"` ile kendi rengini seçer. Koy
 | 031 | Kışın ganimeti: kış orucu | foto: seher vakti karlı orman ve ufuk (Unsplash) | seher | "Pan Flute Solo 11" kamış flüt (Jamendo, CC BY); ilk paylaşımdaki ud parçasında alkış vardı, silinip yeniden paylaşıldı |
 | 032 | Gece kalkanlar (Secde 16, âyet-i kerîme) | foto: camide elleri açık dua eden kişi, arkadan (Unsplash) | fildisi | "Pan Flute Solo 5" kamış flüt (Jamendo, CC BY) |
 | 033 | Kirâmen Kâtibîn (İnfitâr 10-12, âyet-i kerîme) | foto: kâğıda değen dolma kalem (Unsplash) | kum | "Pan Flute Solo 9" kamış flüt (Jamendo, CC BY) |
-| 034 | Mahşer günü (Kehf 47, âyet-i kerîme) | foto: koyu bulutlar altında heybetli dağ (Unsplash) | toprak | "Assagio a violino solo (1)" yalnız keman (Jamendo, CC BY) |
+| 034 | Mahşer günü (Kehf 47, âyet-i kerîme) | foto: koyu bulutlar altında heybetli dağ (Unsplash) | toprak | "Pan Flute Solo 7" kamış flüt (Jamendo, CC BY); ilk paylaşımdaki keman parçası uygun bulunmadı, yeniden üretildi |
 
 ## Fotoğraflı kapak (Unsplash)
 Kapak slaytında `"kind": "photo"` kullanılır: `photo` (photos/ altındaki dosya), `title`, `subtitle`, `credit` ("Fotoğraf: Ad Soyad / Unsplash"), isteğe bağlı `focus` (ör. "center 30%"). Fotoğraflar `images.unsplash.com`'dan indirilir; bu adres `hikmet-notlari` bulut ortamında izinlidir.
