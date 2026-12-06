@@ -1,0 +1,28 @@
+{
+ "type": "hadis",
+ "palette": "toprak",
+ "label": "ÂYET-İ KERÎME",
+ "ambient_file": "audio/jamendo/1545469.mp3",
+ "ambient_start": 7.5,
+ "ambient_credit": "Müzik: “Assagio a violino solo (1)”, Ivan Dolgunov / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ اللّٰهُ تَعَالَى: وَيَوْمَ نُسَيِّرُ الْجِبَالَ وَتَرَى الْاَرْضَ بَارِزَةً وَحَشَرْنَاهُمْ فَلَمْ نُغَادِرْ مِنْهُمْ اَحَدًا.",
+ "turkish": "Allâhü Teâlâ şöyle buyurdu -meâlen-: “**(Hem düşün) o gün(ü ki) dağları yürütürüz ve yeryüzünü apaçık görürsün. Ve onlardan hiçbir kimse bırakmamış, hepsini mahşere toplamışızdır.**”",
+ "source": "Kehf Sûresi, âyet 47",
+ "date": "06 Aralık 2026\n27 Cemâziyelâhir 1448",
+ "ar_size": 54,
+ "tr_size": 38,
+ "slides": [
+  {
+   "kind": "photo",
+   "photo": "photos/034-daglar.jpg",
+   "title": "Mahşer günü",
+   "subtitle": "Dağların yürütüldüğü, kimsenin geride kalmadığı gün",
+   "credit": "Fotoğraf: Valeriia Neganova / Unsplash",
+   "focus": "center 60%",
+   "swipe": "Âyet-i kerîmeyi okumak için kaydır  →"
+  },
+  {
+   "kind": "text"
+  }
+ ]
+}
