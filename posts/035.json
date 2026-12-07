@@ -1,0 +1,17 @@
+{
+ "type": "hadis",
+ "palette": "nane",
+ "ambient_file": "audio/jamendo/1549240.mp3",
+ "ambient_start": 8,
+ "ambient_credit": "Müzik: “Pan Flute Solo 3”, Carlos Carty / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لِجُلَسَائِهِ: أَيَعْجِزُ أَحَدُكُمْ أَنْ يَكْسِبَ أَلْفَ حَسَنَةٍ يُسَبِّحُ أَحَدُكُمْ مِائَةَ تَسْبِيحَةٍ تُكْتَبُ لَهُ أَلْفُ حَسَنَةٍ وَتُحَطُّ عَنْهُ أَلْفُ سَيِّئَةٍ.",
+ "turkish": "Resûlullah Efendimiz sallallâhü aleyhi ve sellem huzurunda bulunanlara buyurdular ki: “**Sizden biriniz (her gün) bin hasene kazanmaktan nasıl âciz olabilir? Biriniz, yüz defa ‘Sübhânallâh’ diye tesbîh eder de kendisine bin hasene yazılır ve kendisinden bin (küçük) günahı silinir.**”",
+ "source": "Sünen-i Tirmizî",
+ "date": "07 Aralık 2026\n28 Cemâziyelâhir 1448",
+ "ar_size": 48,
+ "tr_size": 36,
+ "slides": [
+  {"kind": "photo", "photo": "photos/035-tesbih-cekmek.jpg", "title": "Bin hasene", "subtitle": "Yüz defa “Sübhânallâh” demenin karşılığı", "credit": "Fotoğraf: Mavi Atlas / Unsplash", "focus": "40% 50%", "swipe": "Hadis-i şerifi okumak için kaydır  →"},
+  {"kind": "text"}
+ ]
+}
