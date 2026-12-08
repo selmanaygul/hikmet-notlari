@@ -1,0 +1,27 @@
+{
+ "type": "hadis",
+ "palette": "gul",
+ "ambient_file": "audio/jamendo/1549238.mp3",
+ "ambient_start": 0,
+ "ambient_credit": "Müzik: “Pan Flute Solo 2”, Carlos Carty / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ النَّبِىُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: مَنْ عَظَّمَ شَهْرَ اللهِ رَجَبَ فَقَدْ عَظَّمَ أَمْرَ اللهِ وَمَنْ عَظَّمَ أَمْرَ اللهِ أَدْخَلَهُ جَنَّاتِ النَّعِيمِ وَأَوْجَبَ لَهُ رِضْوَانَهُ الْأَكْبَرَ.",
+ "turkish": "Peygamber Efendimiz sallallâhü aleyhi ve sellem buyurdular: “**Kim, Allâhü Teâlâ’nın ayı olan Receb-i şerîfe tazim ederse, Allâhü Teâlâ’nın emrine tazim etmiş olur. Kim de Allâhü Teâlâ’nın emrine tazim ederse, Cenâb-ı Hak, o kulunu, Naîm Cennetlerine koyar ve rıdvân-ı ekberini (en büyük rızasını) ona vacip kılar.**”",
+ "source": "Beyhakî, Şuabü’l-Îmân",
+ "date": "08 Aralık 2026\n29 Cemâziyelâhir 1448",
+ "ar_size": 48,
+ "tr_size": 36,
+ "slides": [
+  {
+   "kind": "photo",
+   "photo": "photos/036-hilal.jpg",
+   "title": "Receb-i şerif",
+   "subtitle": "Allah’ın ayına tazim",
+   "credit": "Fotoğraf: Vino Li / Unsplash",
+   "focus": "center 40%",
+   "swipe": "Hadis-i şerifi okumak için kaydır  →"
+  },
+  {
+   "kind": "text"
+  }
+ ]
+}

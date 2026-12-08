@@ -55,6 +55,7 @@ Her gönderi `posts/<id>.json` içinde `"palette"` ile kendi rengini seçer. Koy
 | 033 | Kirâmen Kâtibîn (İnfitâr 10-12, âyet-i kerîme) | foto: kâğıda değen dolma kalem (Unsplash) | kum | "Pan Flute Solo 9" kamış flüt (Jamendo, CC BY) |
 | 034 | Mahşer günü (Kehf 47, âyet-i kerîme) | foto: koyu bulutlar altında heybetli dağ (Unsplash) | toprak | "Pan Flute Solo 7" kamış flüt (Jamendo, CC BY); ilk paylaşımdaki keman parçası uygun bulunmadı, yeniden üretildi |
 | 035 | Bin hasene: tesbih | foto: tesbih çeken el (Unsplash) | nane | "Pan Flute Solo 3" kamış flüt (Jamendo, CC BY) |
+| 036 | Receb-i şerif | foto: pembe bulutlar üzerinde hilal (Unsplash) | gul | "Pan Flute Solo 2" kamış flüt (Jamendo, CC BY) |
 
 ## Fotoğraflı kapak (Unsplash)
 Kapak slaytında `"kind": "photo"` kullanılır: `photo` (photos/ altındaki dosya), `title`, `subtitle`, `credit` ("Fotoğraf: Ad Soyad / Unsplash"), isteğe bağlı `focus` (ör. "center 30%"). Fotoğraflar `images.unsplash.com`'dan indirilir; bu adres `hikmet-notlari` bulut ortamında izinlidir.
