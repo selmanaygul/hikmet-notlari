@@ -1,0 +1,17 @@
+{
+ "type": "hadis",
+ "palette": "gokyuzu",
+ "ambient_file": "audio/jamendo/1549237.mp3",
+ "ambient_start": 1,
+ "ambient_credit": "Müzik: “Pan Flute Solo 1”, Carlos Carty / Jamendo (CC BY 3.0)",
+ "arabic": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: صَنَائِعُ الْمَعْرُوفِ تَقِي مَصَارِعَ السُّوءِ وَصَدَقَةُ السِّرِّ تُطْفِئُ غَضَبَ الرَّبِّ.",
+ "turkish": "Resûlullah Efendimiz sallallâhü aleyhi ve sellem buyurdular: “**Yapılan iyilikler, (sahibini) kötü hâllere düşmekten muhafaza eder. Gizli verilen sadaka da Rabb’in gadabını söndürür.**”",
+ "source": "Taberânî, el-Mu’cemü’l-Kebîr",
+ "date": "22 Aralık 2026\n13 Receb 1448",
+ "ar_size": 47,
+ "tr_size": 40,
+ "slides": [
+  {"kind": "photo", "photo": "photos/037-hurma-ikrami.jpg", "title": "Gizli sadaka", "subtitle": "İyilik, sahibini kötü hâllerden korur", "credit": "Fotoğraf: Masjid Pogung Dalangan / Unsplash", "focus": "50% 50%", "swipe": "Hadis-i şerifi okumak için kaydır  →"},
+  {"kind": "text"}
+ ]
+}
